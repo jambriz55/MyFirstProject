@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyFirstAndroidProject"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#178DEF</item>
+        <item name="colorPrimaryVariant">#126BB5</item>
+        <item name="colorSecondary">#178DEF</item>
+        <item name="colorSecondaryVariant">#126BB5</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+    </style>
+</resources>
